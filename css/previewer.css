@@ -1,0 +1,33 @@
+@import url('./navigation.css');
+
+
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    height: auto;
+}
+
+.previewermd {
+    width: 70%;
+    /* margin: 5vh 4vw !important; */
+}
+
+#navigation {
+    background-color: rgb(249, 249, 250);
+}
+
+.markdown-body code {
+    color: khaki;
+    background-color: #333;
+    padding: 0.2em 0.4em;
+}
+
+.markdown-body h1 {
+    color: dodgerblue;
+    text-shadow: 0.1vh 0.1vw 12px rgb(220, 169, 220), 0.2vh 0.2vw 17px bisque,
+        0.1vh 0.1vw 1px black;
+}
