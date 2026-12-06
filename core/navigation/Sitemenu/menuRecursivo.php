@@ -37,7 +37,7 @@
             if (is_dir($rutaAbsoluta)) {
                 // Ocultar prefijo numérico si existe
                 $nombreVisual  = preg_replace('/^\d{2}-/', '', $item);
-                $html         .= "<li>📁 <strong>$nombreVisual</strong>";
+                $html         .= "<li>📁 $nombreVisual";
                 $html         .= $this->setMenu($rutaAbsoluta, $rutaRelativaCompleta, true);
                 $html         .= "</li>";
             } elseif (is_file($rutaAbsoluta)) {

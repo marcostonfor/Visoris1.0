@@ -24,7 +24,7 @@
 
 </head>
 <body>
-    <main>
+    
         <header>
             <figure>
                 <img src="./img/house.svg" alt="home">
@@ -33,6 +33,7 @@
                 </small></figcaption>
             </figure>
         </header>
+        <main id="main">
             <section id="navigation">
                 <nav id="mySidenav" class="sidenav">
                     <a href="javascript:void(0)" class="closebtn" onclick="closeNav()">&times;</a>
@@ -56,7 +57,6 @@
                     }
                 ?>
             </section>
-            
-    </main>
+        </main>
 </body>
 </html>

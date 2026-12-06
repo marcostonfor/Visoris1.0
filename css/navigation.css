@@ -12,6 +12,7 @@
     left: 0;
     background-color: #111;
     /* Black*/
+    color: aliceblue;
     overflow-x: hidden;
     /* Disable horizontal scroll */
     padding-top: 60px;
