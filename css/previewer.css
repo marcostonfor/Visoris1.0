@@ -12,22 +12,22 @@ body {
 }
 
 .previewermd {
-    width: 70%;
-    /* margin: 5vh 4vw !important; */
+    width: 90%;
+    margin: 5vh auto !important; 
+    padding: 3px 6px;
 }
 
 #navigation {
     background-color: rgb(249, 249, 250);
+    width: fit-content;
+    padding: 0.3em;
+    cursor: pointer;
 }
 
 .markdown-body code {
-    color: khaki;
-    background-color: #333;
+    color: #dea;
+    background-color: #4d4c4c !important;
     padding: 0.2em 0.4em;
-}
-
-.markdown-body h1 {
-    color: dodgerblue;
     text-shadow: 0.1vh 0.1vw 12px rgb(220, 169, 220), 0.2vh 0.2vw 17px bisque,
-        0.1vh 0.1vw 1px black;
+        0.1vh 0.1vw 1px black; 
 }

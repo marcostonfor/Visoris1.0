@@ -24,15 +24,6 @@
 
 </head>
 <body>
-    
-        <header>
-            <figure>
-                <img src="./img/house.svg" alt="home">
-                <figcaption><small>
-                    <a href="./README.md">HOME</a>
-                </small></figcaption>
-            </figure>
-        </header>
         <main id="main">
             <section id="navigation">
                 <nav id="mySidenav" class="sidenav">
@@ -44,7 +35,7 @@
             <section class="previewermd markdown-body">
                 <?php
                     try {
-                        $archivo = isset($_GET['md']) ? 'MD/' . ltrim($_GET['md'], '/') : 'README.md';
+                        $archivo = !empty($_GET['md']) ? 'MD/' . ltrim($_GET['md'], '/') : 'README.md';
                         $previewer->setArchivo($archivo);
                         // 1. Obtenemos el contenido crudo del archivo Markdown.
                         $markdown_raw = $previewer->rendermd($archivo);

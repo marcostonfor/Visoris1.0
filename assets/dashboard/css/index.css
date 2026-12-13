@@ -1,0 +1,89 @@
+* {
+    box-sizing: border-box;
+}
+
+#app {
+    width: 100%;
+    height: 98vh;
+    margin: auto auto;
+    padding: 2px 2px;
+    border: 2px double black;
+}
+
+#menu, #menu nav {
+    height: 100%;
+}
+
+#menu {
+    width: fit-content;
+    padding: 2px;
+    border: 1px solid maroon;
+}
+
+#menu nav {
+    width: 12vw;
+    height: 100%;
+    margin: auto 0;
+    border: 2px solid blue;
+}
+
+/* #menu nav #icons_bar {
+    width: 3vw;
+    margin: 2px auto;
+    border: 1px solid hsl(39, 100%, 25%);
+} */
+
+#menu nav #menu_bar {
+    width: 100%;
+    margin: auto auto;
+}
+
+.figure {
+    width: 100%;
+    margin: 2px auto;
+    padding: 3px;
+    text-align: center;
+    border-top: 2px double dodgerblue;
+    border-bottom: 2px double darkslateblue;
+    cursor: pointer;
+}
+
+#editor img {
+    display: block;
+    width: 85%;
+    height: auto;
+    margin: auto auto !important;
+}
+
+.figure:hover img {
+    border: 1px solid darkgoldenrod;
+    padding: 2px;
+}
+
+#menu nav #menu_bar h4 {
+    padding: 5px 2px;
+    display: flex;
+    border-top: 3px ridge darkorange;
+    border-bottom: 3px double darkgoldenrod;
+    box-shadow: inset 12px 12px 100px 150px hsla(0, 0%, 41%, 0.716);
+}
+
+#menu nav #menu_bar h4 img, #menu nav #menu_bar h4 a {
+    /* border: 2px solid black; */
+    padding: 2px;
+    margin: auto 3px;
+}
+
+#menu nav #menu_bar h4 img {
+    display: block;
+    width: 15%;
+    box-shadow: 0 0 10px 5px dimgray, inset 10px 10px 20px 35px darkorange;
+    border-radius: 2px;
+
+}
+
+#menu nav #menu_bar h4 a {
+    display: block;
+    width: 100%;
+    text-align: center;text-decoration: none;
+}

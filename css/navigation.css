@@ -10,7 +10,7 @@
     /* Stay on top */
     top: 0;
     left: 0;
-    background-color: #111;
+    background-color: #dea333;
     /* Black*/
     color: aliceblue;
     overflow-x: hidden;
@@ -25,7 +25,7 @@
 .sidenav a {
     padding: 8px 8px 8px 32px;
     text-decoration: none;
-    font-size: 25px;
+    font-size: 21px;
     color: #818181;
     display: block;
     transition: 0.3s;
@@ -60,4 +60,27 @@
     .sidenav a {
         font-size: 18px;
     }
+}
+
+.sidenav ul {
+    list-style-type: none;
+    padding: 2px;
+}
+
+li.capitulo {
+    color: black;
+    font-weight: 800;
+    font-size: 25px;
+}
+
+.home {
+    border-bottom: 2px double darkgrey;
+}
+
+.home a{
+    font-size: 28px;
+}
+
+.home img {
+    width: 20%;
 }

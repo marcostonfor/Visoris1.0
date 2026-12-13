@@ -19,6 +19,10 @@
 
         $ulClass = $isSubmenu ? ' class="submenu"' : '';
         $html    = "<ul$ulClass>";
+        // Enlace al README de la raíz solo en el primer nivel del menú
+        if (!$isSubmenu) {
+            $html .= '<li class="home"><a href="./"><img src="./img/house.svg" alt="home"> Inicio</a></li>';
+        }
         $items   = scandir($directorio);
 
         $carpetasAignorar = ['Subidasmd', 'Media'];
@@ -37,7 +41,7 @@
             if (is_dir($rutaAbsoluta)) {
                 // Ocultar prefijo numérico si existe
                 $nombreVisual  = preg_replace('/^\d{2}-/', '', $item);
-                $html         .= "<li>📁 $nombreVisual";
+                $html         .= "<li class='capitulo'>📁 $nombreVisual";
                 $html         .= $this->setMenu($rutaAbsoluta, $rutaRelativaCompleta, true);
                 $html         .= "</li>";
             } elseif (is_file($rutaAbsoluta)) {
